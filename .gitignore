@@ -1,2 +1,9 @@
 build/
 /chess
+
+*.o
+*.a
+*.ii
+*.s
+
+/.vscode/
