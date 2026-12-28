@@ -1,9 +1,14 @@
-build/
+/build/
+
 /chess
+/benchmark
+*.exe
 
 *.o
 *.a
-*.ii
-*.s
+*.so
 
-/.vscode/
+.vscode/
+
+*.log
+*.tmp
